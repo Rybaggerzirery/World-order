@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#17212E"/>
+  <g transform="translate(256 256)">
+    <!-- Compass outer ring -->
+    <circle r="142" fill="none" stroke="#C9821E" stroke-width="14" stroke-opacity="0.35"/>
+    <!-- Interlocking diamond shield -->
+    <path d="M0-136 L112-24 L112 24 L0 136 L-112 24 L-112-24 Z" fill="#1F2D3E" stroke="#F2C97D" stroke-width="10"/>
+    <!-- Stylized compass / blade star -->
+    <path d="M0-118 L28-28 L118 0 L28 28 L0 118 L-28 28 L-118 0 L-28-28 Z" fill="#C9821E"/>
+    <path d="M0-84 L16-16 L84 0 L16 16 L0 84 L-16 16 L-84 0 L-16-16 Z" fill="#F6F5F0"/>
+    <circle r="22" fill="#176649" stroke="#17212E" stroke-width="8"/>
+  </g>
+</svg>

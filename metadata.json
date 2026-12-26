@@ -1,0 +1,6 @@
+{
+  "name": "Wayfare",
+  "description": "Customize your male or female adventurer, solve jigsaw puzzles to earn coins, cash, costumes, and tools, recharge energy, and unlock city building, farming, and martial arts arenas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
